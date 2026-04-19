@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="profile-page">
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">H</div>
+            <span>HelpHub AI</span>
+        </div>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="./dashboard.html">Dashboard</a>
+            <a href="#" class="active-nav">Profile</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-card dark-hero">
+            <p class="tagline-small">PROFILE</p>
+            <h1 class="user-name">Ayesha Khan</h1>
+            <p class="user-meta">Both • Karachi</p>
+        </section>
+
+        <div class="profile-grid">
+            
+            <section class="content-card">
+                <p class="tagline-small green-text">PUBLIC PROFILE</p>
+                <h2 class="card-title">Skills and reputation</h2>
+
+                <div class="stats-list">
+                    <div class="stat-item">
+                        <span>Trust score</span>
+                        <strong>100%</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Contributions</span>
+                        <strong>35</strong>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <p class="label">Skills</p>
+                    <div class="badge-group">
+                        <span class="badge sage">Figma</span>
+                        <span class="badge sage">UI/UX</span>
+                        <span class="badge sage">HTML/CSS</span>
+                        <span class="badge sage">Career Guidance</span>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <p class="label">Badges</p>
+                    <div class="badge-group">
+                        <span class="badge green">Design Ally</span>
+                        <span class="badge green">Fast Responder</span>
+                        <span class="badge green">Top Mentor</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <p class="tagline-small green-text">EDIT PROFILE</p>
+                <h2 class="card-title">Update your identity</h2>
+
+                <form class="edit-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" value="Ayesha Khan">
+                        </div>
+                        <div class="form-group">
+                            <label>Location</label>
+                            <input type="text" value="Karachi">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Skills</label>
+                        <input type="text" value="Figma, UI/UX, HTML/CSS, Career Guidance">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Interests</label>
+                        <input type="text" value="Hackathons, UI/UX, Community Building">
+                    </div>
+
+                    <button type="button" class="btn-submit">Save profile</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

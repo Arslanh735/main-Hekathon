@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Messages</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="messages-page">
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">H</div>
+            <span>HelpHub AI</span>
+        </div>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="./dashboard.html">Dashboard</a>
+            <a href="./explore.html">Explore</a>
+            <a href="./messaging.html" class="active-nav">Messages</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-card dark-hero">
+            <p class="tagline-small">INTERACTION / MESSAGING</p>
+            <h1>Keep support moving through direct communication.</h1>
+            <p class="hero-subtext">Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+        </section>
+
+        <div class="messages-grid">
+            
+            <section class="content-card">
+                <p class="tagline-small green-text">CONVERSATION STREAM</p>
+                <h2 class="card-title">Recent messages</h2>
+
+                <div class="message-list">
+                    <div class="message-item">
+                        <div class="message-info">
+                            <h5>Ayesha Khan &rarr; Sara Noor</h5>
+                            <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+                        </div>
+                        <div class="time-badge">09:45 AM</div>
+                    </div>
+
+                    <div class="message-item">
+                        <div class="message-info">
+                            <h5>Hassan Ali &rarr; Ayesha Khan</h5>
+                            <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+                        </div>
+                        <div class="time-badge">11:10 AM</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <p class="tagline-small green-text">SEND MESSAGE</p>
+                <h2 class="card-title">Start a <br>conversation</h2>
+
+                <form class="msg-form">
+                    <div class="form-group">
+                        <label>To</label>
+                        <select>
+                            <option>Ayesha Khan</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+                    </div>
+
+                    <button type="button" class="btn-submit">Send</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

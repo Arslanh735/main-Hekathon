@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">H</div>
+            <span>HelpHub AI</span>
+        </div>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="#" class="active-nav">Dashboard</a>
+            <a href="./explore.html">Explore</a>
+            <a href="./ai-center.html">AI Center</a>
+        </nav>
+        <div class="user-pill">
+            <span>Ayesha Khan</span>
+            <div class="avatar-small">AK</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-card dark-hero">
+            <p class="tagline-small">DASHBOARD</p>
+            <h1>Welcome back, Ayesha.</h1>
+            <p class="hero-subtext">You have 2 active requests and 3 people waiting for your help today.</p>
+        </section>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p>Trust Score</p>
+                <h2>100%</h2>
+                <div class="mini-progress"><div class="fill" style="width: 100%"></div></div>
+            </div>
+            <div class="stat-card">
+                <p>Contributions</p>
+                <h2>35</h2>
+                <span>Top 5% this week</span>
+            </div>
+            <div class="stat-card">
+                <p>Total Solved</p>
+                <h2>12</h2>
+                <span>Across 4 categories</span>
+            </div>
+        </div>
+
+        <div class="dashboard-layout">
+            <div class="activity-section">
+                <section class="content-card">
+                    <p class="tagline-small green-text">YOUR ACTIVE REQUESTS</p>
+                    <div class="compact-list">
+                        <div class="compact-item">
+                            <div class="item-info">
+                                <strong>Need review on JS quiz app</strong>
+                                <p>Status: Open • 2 Helpers matched</p>
+                            </div>
+                            <button class="btn-text">View</button>
+                        </div>
+                        <div class="compact-item">
+                            <div class="item-info">
+                                <strong>Figma feedback for poster</strong>
+                                <p>Status: In Progress • Chatting with Hassan</p>
+                            </div>
+                            <button class="btn-text">Chat</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="recommend-section">
+                <section class="content-card">
+                    <p class="tagline-small green-text">RECOMMENDED FOR YOU</p>
+                    <h2 class="card-title-small">Based on your skills</h2>
+                    
+                    <div class="rec-item">
+                        <span class="badge sage">Web Development</span>
+                        <h5>Responsive Portfolio help</h5>
+                        <p>Sara Noor needs layout guidance...</p>
+                        <button class="btn-sm-teal">Help now</button>
+                    </div>
+
+                    <div class="rec-item">
+                        <span class="badge sage">UI/UX</span>
+                        <h5>Landing page critique</h5>
+                        <p>User needs help with spacing...</p>
+                        <button class="btn-sm-teal">Help now</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
